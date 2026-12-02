@@ -2,6 +2,9 @@
 const donationForm = document.getElementById("donation-form");
 const formMessage = document.getElementById("form-message");
 
+// Enable the practice check only when this local script is available.
+donationForm.querySelector('button[type="submit"]').disabled = false;
+
 donationForm.addEventListener("submit", function (event) {
     event.preventDefault();
     donationForm.reset();
