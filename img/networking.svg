@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-labelledby="title desc">
+<title id="title">Network Connections</title>
+<desc id="desc">A simple computer screen connected to three network nodes</desc>
+<rect width="400" height="300" rx="18" fill="#D7E9F0"/>
+<rect x="122" y="55" width="156" height="112" rx="8" fill="#204C6B"/>
+<rect x="134" y="67" width="132" height="88" fill="#FFFFFF"/>
+<path d="M160 115 L190 91 L216 112 L240 86" fill="none" stroke="#2B7994" stroke-width="7" stroke-linecap="round"/>
+<path d="M200 168 V188 M170 190 H230" stroke="#204C6B" stroke-width="9" stroke-linecap="round"/>
+<path d="M200 196 V226 M200 226 H85 M200 226 H315 M85 226 V244 M315 226 V244" fill="none" stroke="#2B7994" stroke-width="6"/>
+<circle cx="85" cy="253" r="18" fill="#204C6B"/>
+<circle cx="200" cy="253" r="18" fill="#204C6B"/>
+<circle cx="315" cy="253" r="18" fill="#204C6B"/>
+</svg>
